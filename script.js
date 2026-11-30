@@ -1,6 +1,4 @@
-// ---------- 1. DATA ----------
-// sample weather data for each city (not live)
-// every city has 5 days, every day has max, min, humidity, rain and weather
+
 var delhi = [
   { max: 37, min: 24, humidity: 30, rain: 0,  weather: "sunny" },
   { max: 38, min: 25, humidity: 28, rain: 0,  weather: "sunny" },
@@ -46,8 +44,7 @@ var manali = [
 ];
 
 
-// ---------- 2. ICON ----------
-// gives the icon and name for a weather type
+
 function getIcon(weather) {
   if (weather == "sunny") {
     return "☀️ Sunny / Clear";
@@ -63,13 +60,11 @@ function getIcon(weather) {
 }
 
 
-// ---------- 3. SHOW THE FORECAST ----------
-// runs when the page loads, when a city is chosen and when the button is clicked
+
 function showForecast() {
-  // find out which city is selected
+
   var city = document.getElementById("city").value;
 
-  // pick the matching data
   var days;
   if (city == "Delhi") {
     days = delhi;
@@ -85,15 +80,14 @@ function showForecast() {
     days = london;
   }
 
-  // build one table row for each day
+
   var rows = "";
   for (var i = 0; i < days.length; i++) {
     var day = days[i];
-    var swing = day.max - day.min;   // difference between day and night
+    var swing = day.max - day.min;   
     var note = swing + "°C";
     var rowClass = "";
 
-    // wide swing if the difference is 12 or more
     if (swing >= 12) {
       rowClass = ' class="wide"';
       note = note + " <mark>wide swing!</mark>";
@@ -110,18 +104,17 @@ function showForecast() {
     rows = rows + "</tr>";
   }
 
-  // put the rows and the heading on the page
+
   document.getElementById("rows").innerHTML = rows;
   document.getElementById("caption").innerHTML = "Weather forecast for " + city;
 
-  // now the clothing advice
+
   showAdvice(days);
 }
 
 
-// ---------- 4. CLOTHING ADVICE ----------
 function showAdvice(days) {
-  // find the hottest day, the coldest night and what weather is coming
+
   var hottest = 0;
   var coldest = 100;
   var hasRain = false;
@@ -154,7 +147,7 @@ function showAdvice(days) {
     }
   }
 
-  // write the advice, one line for each condition
+
   var advice = "";
 
   if (coldest <= 5) {
@@ -188,5 +181,5 @@ function showAdvice(days) {
 }
 
 
-// show Delhi when the page first opens
+
 showForecast();
