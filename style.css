@@ -1,0 +1,128 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: aliceblue;
+  color: black;
+  line-height: 1.5;
+}
+
+header {
+  background: darkblue;
+  color: white;
+  padding: 15px 20px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+section {
+  background: white;
+  border: 1px solid lightgray;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-top: 0;
+  color: darkblue;
+}
+
+/* form */
+input, select, button {
+  font-size: 16px;
+  padding: 6px 8px;
+  margin: 4px 8px 4px 0;
+}
+
+button {
+  background: darkblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: navy;
+}
+
+/* table */
+.tablebox {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+th, td {
+  border: 1px solid lightgray;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: darkblue;
+  color: white;
+}
+
+tr.wide {
+  background: mistyrose;
+}
+
+/* day vs night bar */
+progress {
+  width: 80px;
+}
+
+/* clothing advice card */
+.card {
+  background: lightyellow;
+  border-left: 6px solid gold;
+  padding: 5px 15px;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+dd {
+  margin-left: 25px;
+}
+
+footer {
+  background: darkblue;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+address {
+  font-style: normal;
+}
+

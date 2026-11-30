@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Weather and Clothing Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Travel Weather and Clothing Guide</h1>
+  <nav>
+    <a href="#forecast">Forecast</a>
+    <a href="#advice">What to wear</a>
+    <a href="#help">Help</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- city selector -->
+  <section>
+    <h2>Choose your destination</h2>
+    <form>
+      <label for="city">City:</label>
+      <select id="city" onchange="showForecast()">
+        <option>Delhi</option>
+        <option>Shimla</option>
+        <option>Goa</option>
+        <option>Dubai</option>
+        <option>London</option>
+        <option>Manali</option>
+      </select>
+
+      <button type="button" onclick="showForecast()">Show forecast</button>
+    </form>
+  </section>
+
+  <!-- forecast table -->
+  <section id="forecast">
+    <h2>5-day forecast</h2>
+    <div class="tablebox">
+      <table>
+        <caption id="caption"></caption>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Weather</th>
+            <th>Max Temp (°C)</th>
+            <th>Min Temp (°C)</th>
+            <th>Humidity (%)</th>
+            <th>Rain Chance (%)</th>
+            <th>Day vs Night</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- clothing advice -->
+  <section id="advice">
+    <h2>What to pack and wear</h2>
+    <div class="card">
+      <ul id="tips"></ul>
+    </div>
+  </section>
+
+  <!-- help section -->
+  <section id="help">
+    <h2>Help</h2>
+
+    <h3>Weather icons</h3>
+    <dl>
+      <dt>☀️ Sunny / Clear</dt>
+      <dd>Clear sky, no rain.</dd>
+      <dt>🌦️ Light Rain</dt>
+      <dd>Small showers, keep an umbrella.</dd>
+      <dt>⛈️ Thunderstorm</dt>
+      <dd>Heavy rain with lightning.</dd>
+      <dt>❄️ Snowy / Cold</dt>
+      <dd>Snowfall and freezing temperature.</dd>
+      <dt>💨 Windy</dt>
+      <dd>Strong winds, can feel colder.</dd>
+    </dl>
+
+    <h3>How to use this page</h3>
+    <ol>
+      <li>Select a city from the list.</li>
+      <li>Read the 5-day forecast table.</li>
+      <li>Check the clothing advice below it.</li>
+    </ol>
+
+    <h3>Travel tips</h3>
+    <ul>
+      <li>Pack clothes you can wear in layers.</li>
+      <li>Keep medicines in your hand luggage.</li>
+      <li>Check a live forecast before you leave.</li>
+    </ul>
+
+    <h3>Is this live weather?</h3>
+    <p>No. The numbers are sample data made for this project.</p>
+
+    <h3>What is a wide swing?</h3>
+    <p>When the difference between the day's max and night's min is 12°C or more. The row turns pink, the bar gets longer and a highlighted note appears.</p>
+  </section>
+
+</main>
+
+<footer>
+  <address>
+    Made by Code Crew<br>
+    Internet Programming project
+  </address>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
