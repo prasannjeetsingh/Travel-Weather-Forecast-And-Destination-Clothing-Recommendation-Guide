@@ -45,7 +45,7 @@ h2 {
   color: darkblue;
 }
 
-/* form */
+
 input, select, button {
   font-size: 16px;
   padding: 6px 8px;
@@ -63,7 +63,7 @@ button:hover {
   background: navy;
 }
 
-/* table */
+
 .tablebox {
   overflow-x: auto;
 }
@@ -94,12 +94,12 @@ tr.wide {
   background: mistyrose;
 }
 
-/* day vs night bar */
+
 progress {
   width: 80px;
 }
 
-/* clothing advice card */
+
 .card {
   background: lightyellow;
   border-left: 6px solid gold;
